@@ -4,11 +4,10 @@ The C++ code is based on the DTI methodology from the paper "Free water eliminat
 
 The Required external libraries are Eigen. It was used for its least-squares algorithm in initializing an initial guess for the embedding map X.
 
-The theoretical background can be found in: "From High Energy Physics to Low Level Vision" by Sochen N. 
+The theoretical background can be found in: "From High Energy Physics to Low Level Vision" by N. Sochen, R. Kimmel, and R. Malladi . 
 
 I included in the main folder some of the tensors computations eg. Christoffel Symbols in the pdf titled "Some Tensors and theirs Derivatives used in the Gradient Descent"
 
-$\int z dz$
 
 The DTIdataset3.csv and bvectDTI30.csv are sample brain datasets.
 
