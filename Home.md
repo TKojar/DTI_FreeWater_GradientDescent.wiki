@@ -8,5 +8,7 @@ The DTIdataset3.csv and bvectDTI30.csv are sample brain datasets.
 
 Even though the code is very slow as of now, I uploaded it in hope that others can help to improve its speeds and correctness.
 
+If you have any questions you can email me at tomas.kojar@mail.utoronto.ca.
+
 Best wishes,
 Tomas
